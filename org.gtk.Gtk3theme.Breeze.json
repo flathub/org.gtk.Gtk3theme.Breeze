@@ -103,8 +103,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/plasma/6.8.3/breeze-gtk-6.8.3.tar.xz",
-                    "sha256": "9b96db2c0dd1a6ca018f9bb1cea4ed0947f140cd30f2106d9652448202e47c50",
+                    "url": "https://download.kde.org/stable/plasma/6.8.4/breeze-gtk-6.8.4.tar.xz",
+                    "sha256": "1b5fbce74f5f651fd837a6cca390a406f7f794e3200d7980ab575b61cb79ea60",
                     "dest": "breeze-gtk",
                     "x-checker-data": {
                         "type": "anitya",
@@ -115,8 +115,8 @@
                 },
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/plasma/6.8.3/breeze-6.8.3.tar.xz",
-                    "sha256": "1d47a61f9f397f212d7a23d7ed7a7289b026757a050610304bb945dc067937e2",
+                    "url": "https://download.kde.org/stable/plasma/6.8.4/breeze-6.8.4.tar.xz",
+                    "sha256": "ebda867fc134719273291839ae05ea1e678989b5c822d724549d59612be907c5",
                     "dest": "breeze",
                     "x-checker-data": {
                         "type": "anitya",
